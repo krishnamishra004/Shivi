@@ -1,0 +1,288 @@
+<html>
+<head>
+    <title>Happy Birthday, Beautiful</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="mysong.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Toggle -->
+    <button id="musicToggle" class="music-toggle">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="floating-hearts"></div>
+        <div class="sparkles"></div>
+        <div class="hero-content">
+            <h1 class="hero-name">Happy Birthday, Shivu</h1>
+            <p class="hero-message">✨ “Today we celebrate one of the most beautiful souls I know. Your smile has a way of brightening up everything around, and your presence makes every moment feel special. Here’s to another year of adventures, laughter, and happiness for you — you truly deserve the best.” ✨</p>
+            <div class="scroll-indicator">
+                <span>Scroll to explore your special day</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <p class="section-subtitle">Every photo tells a story of our Bond</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="firstmeeting.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ Our First Personal Meeting 🤝💫❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="firstchai.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ Our First Lovely Chai Moment ☕💫🤍😊</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="happiness.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ Moment Of Happiness 🌸😊💫❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="reaction.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ My Reaction While Spending Time With You 😍🤗💫😊❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="secondhand.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ Our Second Hand-In-Hand 🤝💫❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="home.jpg">
+                    <div class="gallery-overlay">
+                        <span>✨ Home is with you 🏡🤍😊💫</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Lane Section -->
+    <section class="memory-section">
+        <div class="container">
+            <h2 class="section-title">Our Memory Lane</h2>
+            <p class="section-subtitle">Click each memory to unlock a special surprise</p>
+            
+            <div class="memory-grid">
+                <div class="memory-card" onclick="revealMemory(1)">
+                    <div class="memory-front">
+                        <div class="memory-icon">💌</div>
+                        <h3>Our First Date🌸🤍✨</h3>
+                        <p>Click to reveal the magic</p>
+                    </div>
+                    <div class="memory-back" id="memory1">
+                        <div class="love-letter">
+                            <h4>That Perfect Days</h4>
+                            <p>✨ “Our first date wasn’t at a café or a movie, but in those everyday study sessions where we met, laughed, and vibed together. 📚💫 From sharing notes to sharing smiles, every little moment felt special — like our own kind of fun-filled adventure. 🌸🤝😊”</p>
+                            <div class="letter-hearts">💕💖💕</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="memory-card" onclick="revealMemory(2)">
+                    <div class="memory-front">
+                        <div class="memory-icon">🌟</div>
+                        <h3>Your Laugh</h3>
+                        <p>The sound that brightens my world</p>
+                    </div>
+                    <div class="memory-back" id="memory2">
+                        <div class="animated-message">
+                            <div class="bouncing-text">
+                                <span>Y</span><span>o</span><span>u</span><span>r</span>
+                                <span>l</span><span>a</span><span>u</span><span>g</span><span>h</span>
+                                <span>i</span><span>s</span>
+                                <span>m</span><span>y</span>
+                                <span>f</span><span>a</span><span>v</span><span>o</span><span>r</span><span>i</span><span>t</span><span>e</span>
+                                <span>s</span><span>o</span><span>n</span><span>g</span>
+                            </div>
+                            <div class="music-notes">♪ ♫ ♪ ♫ ♪</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="memory-card" onclick="revealMemory(3)">
+                    <div class="memory-front">
+                        <div class="memory-icon">🌹</div>
+                        <h3>Why I Love You</h3>
+                        <p>A thousand reasons and more</p>
+                    </div>
+                    <div class="memory-back" id="memory3">
+                        <div class="reasons-list">
+                            <div class="reason-item">Your Smile😊✨</div>
+                            <div class="reason-item">Your Presence 🌸💫</div>
+                            <div class="reason-item">Your Energy🔥🤝</div>
+                            <div class="reason-item">Your Support🤍🌟</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="memory-card" onclick="revealMemory(4)">
+                    <div class="memory-front">
+                        <div class="memory-icon">🎁</div>
+                        <h3>Secret Photo</h3>
+                        <p>A hidden treasure just for you</p>
+                    </div>
+                    <div class="memory-back" id="memory4">
+                        <div class="secret-photo">
+                            <img src="secret.jpg" class="revealed-photo">
+                            <p class="photo-caption">"This is how I see you - absolutely radiant and perfect in every way"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="memory-card" onclick="revealMemory(5)">
+                    <div class="memory-front">
+                        <div class="memory-icon">⭐</div>
+                        <h3>Future Dreams</h3>
+                        <p>All the adventures waiting for us</p>
+                    </div>
+                    <div class="memory-back" id="memory5">
+                        <div class="dreams-container">
+                            <div class="dream-item">Successful Career Together💼🔥</div>
+                            <div class="dream-item">Exploring the World🌏✈️</div>
+                            <div class="dream-item">Personal Growth Together📚🌸</div>
+                            <div class="dream-item">Memories that Matter📸🤝</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="memory-card" onclick="revealMemory(6)">
+                    <div class="memory-front">
+                        <div class="memory-icon">💝</div>
+                        <h3>Birthday Wish</h3>
+                        <p>My special wish for you today</p>
+                    </div>
+                    <div class="memory-back" id="memory6">
+                        <div class="birthday-wish">
+                            <div class="wish-candles">🕯️🕯️🕯️</div>
+                            <p class="wish-text">✨ I wish for your happiness to multiply 🌸💫, your dreams to come true 🌠📚, and our love to grow stronger with each passing day 💕🤝. You deserve all the joy in the world 🌍🎉, my beautiful Shivu 💖🌹.</p>
+                            <div class="wish-sparkles">✨ ⭐ ✨ ⭐ ✨</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section class="quotes-section">
+        <div class="container">
+            <h2 class="section-title">Words from the Heart</h2>
+            
+            <div class="quotes-carousel">
+                <div class="quote active">
+                    <blockquote>
+                        "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."
+                    </blockquote>
+                    <cite>— Krishu</cite>
+                </div>
+                <div class="quote">
+                    <blockquote>
+                        "You are my today and all of my tomorrows."
+                    </blockquote>
+                    <cite>— Krishu</cite>
+                </div>
+                <div class="quote">
+                    <blockquote>
+                        "I love you not only for what you are, but for what I am when I am with you."
+                    </blockquote>
+                    <cite>— Krishu</cite>
+                </div>
+                <div class="quote">
+                    <blockquote>
+                        "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage."
+                    </blockquote>
+                    <cite>—Krishu</cite>
+                </div>
+            </div>
+            
+            <div class="quote-navigation">
+                <button class="quote-nav prev" onclick="changeQuote(-1)">‹</button>
+                <div class="quote-dots">
+                    <span class="dot active" onclick="currentQuote(1)"></span>
+                    <span class="dot" onclick="currentQuote(2)"></span>
+                    <span class="dot" onclick="currentQuote(3)"></span>
+                    <span class="dot" onclick="currentQuote(4)"></span>
+                </div>
+                <button class="quote-nav next" onclick="changeQuote(1)">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Section -->
+    <section class="surprise-section">
+        <div class="container">
+            <button id="surpriseBtn" class="surprise-button">
+                <span class="btn-text">Click to Reveal Your Surprise</span>
+                <div class="btn-glow"></div>
+            </button>
+        </div>
+    </section>
+
+    <!-- Hidden Surprise Content -->
+    <div id="surpriseModal" class="surprise-modal">
+        <div class="modal-content">
+            <div class="confetti-container"></div>
+            <div class="surprise-content">
+                <div class="glowing-heart">💖</div>
+                <h2 class="surprise-title">My Dearest Shivu</h2>
+                <p class="surprise-message">
+                    ✨ *“ Firstly Happy Birthday To You And There’s something about you that makes every day feel brighter 🌸💫. You’ve brought joy, laughter, and so many unforgettable moments into my life. Your kindness touches everyone, and your beautiful soul truly makes the world a better place 🌍✨.
+                </p>
+                <div class="proposal-section">
+                    <div class="ring-animation">💍</div>
+                    <h3 class="proposal-text">✨ “I will always take care of you 🤝💫 the way no one else ever can 💕🌸… Tujhe kya lagta hai? Yes ✅ or Maybe...?😊✨”</h3>
+                    <div class="proposal-buttons">
+                        <button class="yes-btn" onclick="showYesResponse()">Yes! 💕</button>
+                        <button class="maybe-btn" onclick="showMaybeResponse()">Maybe... 😊</button>
+                    </div>
+                </div>
+            </div>
+            <button class="close-modal" onclick="closeSurprise()">×</button>
+        </div>
+    </div>
+
+    <!-- Yes Response Modal -->
+    <div id="yesModal" class="yes-modal">
+        <div class="yes-content">
+            <div class="celebration-hearts"></div>
+            <h2>You've made me the happiest person alive! 🎉</h2>
+            <p>I love you more than words can express. Here's to forever together! 💖</p>
+            <button onclick="closeYesModal()" class="close-yes">Continue Celebrating</button>
+        </div>
+    </div>
+
+    <!-- Footer Message -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-message">From your biggest Fan — forever yours Krishu 💖</p>
+            <div class="footer-hearts">
+                <span>💕</span>
+                <span>💖</span>
+                <span>💕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
